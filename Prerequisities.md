@@ -1,6 +1,6 @@
 All you need to bring is a sense of adventure! ...and a laptop with a USB port.
 
-###If you plan to follow the guided workshop (Particle Photon + Firmata/Johnny-Five), download and install
+### If you plan to follow the guided workshop (Particle Photon + Firmata/Johnny-Five), download and install
 
  - [Particle Build Username](https://login.particle.io/login?app=web-ide&redirect=https://build.particle.io/build),
  - [Azure Account -- Link for free trial](https://azure.microsoft.com/en-us/offers/ms-azr-0044p/)
