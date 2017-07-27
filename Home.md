@@ -20,7 +20,7 @@ While we will provide some guided instruction and are happy to answer questions,
 
 **The two days offer the same content: choose just one! Supplies and seats are limited!**
 
-SCHEDULE for TUESDAY, JAN. 10 (Sessions 1 & 2)
+SCHEDULE for International NodeBots Day
 
  - 9:00 AM: Breakfast
  - 10:00 AM: First Guided Workshop
