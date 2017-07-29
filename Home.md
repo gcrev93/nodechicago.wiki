@@ -36,6 +36,5 @@ If you're a NodeBot newbie, welcome! We'll begin the workshop with guided instru
 
 If you're a NodeBots expert, feel free to build any kind of NodeBot you desire. Just remember that if you want to participate in the challenge, you should have a look at the rules at the right. 
 
-Be sure to check out troubleshooting pages if you get stuck. Or ask around and make a new friend in the process!
-
 Good luck and have fun!
+ 
