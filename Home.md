@@ -1,4 +1,4 @@
-# Welcome to the International NodeBots Day Chicago Workshop Wiki!
+# Welcome to the International NodeBots Day Chicago Workshop Wiki! ( http://aka.ms/nodechi)
 
 ![Bots!](https://github.com/hxlnt/feather-nodebot/blob/master/how-to_photos/car3.gif)
 
