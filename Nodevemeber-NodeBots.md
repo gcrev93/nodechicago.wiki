@@ -35,7 +35,7 @@ Before starting this workshop, be sure you are connected to the MSFTGuest Wifi. 
 
 **Please be sure you have the correct device, you do not want to claim another attendees board**
 
-7. Once you have your Device ID, head to the [Particle Web IDE](https://build.particle.io/build) and login or register if you do not have an account. 
+6. Once you have your Device ID from step 3, head to the [Particle Web IDE](https://build.particle.io/build) and login or register if you do not have an account. 
 
 8. Once you are logged in, in the leftmost menu choose the fifth icon on the bottom left labeled *Devices*. Press the *ADD A NEW DEVICE* button, and enter the Device ID gotten from the document. Next name your photon (please dont forget it, it will be used in future tutorials), and the photon is yours :)
 
