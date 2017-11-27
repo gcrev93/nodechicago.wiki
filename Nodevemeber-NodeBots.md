@@ -33,8 +33,6 @@ Before starting this workshop, be sure you are connected to the MSFTGuest Wifi. 
 
 5. Once the board has found the wifi, it will restart, start to flash green and then flash a light blue. Once that light blue light is flashing slowly, the board is then ready for code.
 
-6. Before executing code however, you will need to claim your device.You will need to get the Device ID number to claim it. Open up this [document](https://1drv.ms/x/s!AqurO8lAKVhz1RSafEd16nV1kiJ3) and find the Device Id number linked to your photon number printed on the front of your Particle Photon box, in black ink. 
-
 **Please be sure you have the correct device, you do not want to claim another attendees board**
 
 7. Once you have your Device ID, head to the [Particle Web IDE](https://build.particle.io/build) and login or register if you do not have an account. 
