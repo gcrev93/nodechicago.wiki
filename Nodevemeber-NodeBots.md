@@ -24,7 +24,7 @@ Before starting this workshop, be sure you are connected to the MSFTGuest Wifi. 
 
 3. Open a command prompt, and run the command `particle serial wifi`
 
-4. Say **Yes** when it asks you to scan for networks. Press the down button until you see **MSFTGuest**. Select this wifi and then select the *Security Type* as **Unsecured**.
+4. Say **No** when it asks you to scan for networks. When it ask for the SSID type in **vummiv**. Then select the *Security Type* as **Unsecured**.
 
 5. Once the board has found the wifi, it will restart, start to flash green and then flash a light blue. Once that light blue light is flashing slowly, the board is then ready for code.
 
