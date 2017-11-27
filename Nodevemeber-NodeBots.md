@@ -27,7 +27,7 @@ Before starting this workshop, be sure you are connected to the MSFTGuest Wifi. 
 
 2. Once your Photon is plugged in to your laptop look at flashing light. If it is flashing green, press and hold the setup button until it is flashing a dark blue. If it is flashing blue, this means you are in setup mode.
 
-3. Open a command prompt, and run the command `particle serial wifi`
+3. Open a command prompt, and run the command `particle identify` and be sure to take note of your device ID. Next run the command `particle serial wifi`
 
 4. Say **No** when it asks you to scan for networks. When it ask for the SSID type in **vummiv**. Then select the *Security Type* as **Unsecured**.
 
