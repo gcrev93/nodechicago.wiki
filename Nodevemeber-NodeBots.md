@@ -1,3 +1,5 @@
+# https://aka.ms/NBNov
+
 # 0. Prerequisites
 All you need to bring is a sense of adventure! ...and a laptop with a USB port.
 
