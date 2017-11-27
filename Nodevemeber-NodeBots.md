@@ -1,5 +1,8 @@
 # https://aka.ms/NBNov
 
+## Wifi SSID: vummiv 
+## No Password
+
 # 0. Prerequisites
 All you need to bring is a sense of adventure! ...and a laptop with a USB port.
 
